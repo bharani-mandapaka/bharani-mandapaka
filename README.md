@@ -10,4 +10,6 @@ Outside the day job I'm a wannabe developer (okay, really a vibe coder) putting 
 - **[Vatapi-Jeernam](https://github.com/bharani-mandapaka/Vatapi-Jeernam)**: pulls food-delivery receipts and bank alerts out of Gmail and turns them into a local spending dashboard, what I'm actually spending by month, by app, on convenience fees, on coupons. Runs entirely on my machine. Python.
 - **A portfolio site**: for an artist.
 
+Also building a site for **[Matsya Foundation](https://github.com/bharani-mandapaka/mathysa-foundation)**, an NGO doing flood relief in Chennai. Their main program runs every monsoon season (September to November), distributing clothing, tarpaulins, and food staples to affected families. The site has crisis stats, a flood timeline, and a donation calculator built out already. Still finishing it up, no payment integration yet.
+
 📫 meetbharani91@gmail.com
